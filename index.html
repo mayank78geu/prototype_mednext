@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mednext | Healthcare Platform Prototype</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb orb-one"></div>
+  <div class="bg-orb orb-two"></div>
+
+  <header class="hero fade-in-up">
+    <nav class="nav container">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>Mednext</span>
+      </div>
+      <div class="nav-links">
+        <a href="#patient">Patient</a>
+        <a href="#doctor">Doctor</a>
+        <a href="#admin">Hospital Admin</a>
+      </div>
+      <button class="btn btn-primary">Get Started</button>
+    </nav>
+
+    <section class="hero-content container">
+      <div>
+        <p class="tag">Smart Care Coordination Platform</p>
+        <h1>Connecting Patients, Doctors, and Hospitals in one seamless experience.</h1>
+        <p class="subtext">
+          Discover nearby specialists, manage daily consultations, and streamline hospital appointment operations with a modern, secure, and efficient platform.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary">Book Appointment</button>
+          <button class="btn btn-secondary">View Demo</button>
+        </div>
+      </div>
+      <aside class="hero-card float-card">
+        <h3>Today's Platform Snapshot</h3>
+        <ul>
+          <li><strong>126</strong> Appointments booked</li>
+          <li><strong>38</strong> Doctors available nearby</li>
+          <li><strong>17</strong> Hospitals actively managing requests</li>
+        </ul>
+      </aside>
+    </section>
+  </header>
+
+  <main class="container section-stack">
+    <section id="patient" class="panel reveal-on-scroll">
+      <div class="panel-header">
+        <h2>Patient Experience</h2>
+        <p>Find trusted healthcare providers near your location and book instantly.</p>
+      </div>
+      <div class="card-grid">
+        <article class="feature-card">
+          <h3>Nearby Search</h3>
+          <p>Search doctors and hospitals by specialty and distance from your location.</p>
+          <span class="chip">GPS Based Results</span>
+        </article>
+        <article class="feature-card">
+          <h3>Doctor & Hospital Info</h3>
+          <p>View doctor experience, associated hospital, consultation schedule, and ratings.</p>
+          <span class="chip">Transparent Profiles</span>
+        </article>
+        <article class="feature-card">
+          <h3>Fast Booking</h3>
+          <p>Choose time slots and confirm appointments directly through the platform in seconds.</p>
+          <span class="chip">Instant Confirmations</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="doctor" class="panel reveal-on-scroll">
+      <div class="panel-header">
+        <h2>Doctor Workspace</h2>
+        <p>Everything a doctor needs for daily practice in one secure dashboard.</p>
+      </div>
+      <div class="card-grid two-col">
+        <article class="feature-card">
+          <h3>Daily Schedule View</h3>
+          <p>Track today's appointments with hospital details and patient timeline.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Patient Records</h3>
+          <p>Review medical history, reports, and prior prescriptions before each consultation.</p>
+        </article>
+        <article class="feature-card">
+          <h3>e-Prescriptions</h3>
+          <p>Prescribe medicines and diagnostic tests digitally during or after consultation.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Multi-Hospital Coordination</h3>
+          <p>Know exactly where each appointment is scheduled across associated hospitals.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="admin" class="panel reveal-on-scroll">
+      <div class="panel-header">
+        <h2>Hospital Admin Control</h2>
+        <p>Operational visibility to streamline appointments and walk-in management.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h4>Live Appointments List</h4>
+          <p>Monitor all booked appointments at your hospital with doctor and patient details.</p>
+        </div>
+        <div class="timeline-item">
+          <h4>Walk-In Registration</h4>
+          <p>Book slots for walk-in patients and assign them based on doctor availability.</p>
+        </div>
+        <div class="timeline-item">
+          <h4>Patient Profile Access</h4>
+          <p>Check visit history and ensure smooth front-desk operations with complete context.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© 2026 Mednext Prototype — Clean, modern healthcare experience.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
